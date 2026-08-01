@@ -1,0 +1,6 @@
+{
+  "name": "A1C Auto Services",
+  "description": "Premium mobile auto repair and detailing in Granbury, Texas. Taking your sweet ride to the next level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
